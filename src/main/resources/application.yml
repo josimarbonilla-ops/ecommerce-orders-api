@@ -1,0 +1,15 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://aws-1-us-east-2.pooler.supabase.com:5432/postgres?sslmode=require
+    username: postgres.bqnwqsdzhhdnharqgdso
+    password: 0VdBxp5Z7ngusk3e
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    properties:
+      hibernate:
+        # Esto ayuda a que no falle al intentar leer metadatos antes de conectar
+        boot:
+          allow_jdbc_metadata_access: false
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    hibernate:
+      ddl-auto: update
